@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelFar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>TravelFar</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero">
+            <h2>Explore the World with TravelFar</h2>
+            <p>Your adventure starts here.</p>
+        </div>
+    </section>
+
+    <section id="destinations">
+        <h2>Top Destinations</h2>
+        <div class="destination-cards">
+            <div class="destination-card">
+                <img src="paris.jpg" alt="Paris">
+                <h3>Paris</h3>
+                <p>The City of Lights</p>
+            </div>
+            <div class="destination-card">
+                <img src="tokyo.jpg" alt="Tokyo">
+                <h3>Tokyo</h3>
+                <p>A mix of modern and tradition</p>
+            </div>
+            <div class="destination-card">
+                <img src="nyc.jpg" alt="New York">
+                <h3>New York</h3>
+                <p>The City that Never Sleeps</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>Book Your Trip</h2>
+        <form id="booking-form">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="destination">Select Destination</label>
+            <select id="destination" name="destination" required>
+                <option value="paris">Paris</option>
+                <option value="tokyo">Tokyo</option>
+                <option value="nyc">New York</option>
+            </select>
+
+            <label for="date">Select Travel Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>For more information, reach out to us:</p>
+        <form id="contact-form">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 TravelFar</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
